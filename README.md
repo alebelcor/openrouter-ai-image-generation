@@ -119,14 +119,14 @@ See some model configurations [here](https://gist.github.com/alebelcor/e88de4d42
 Generate image:
 
 ```bash
-pnpm dev
+pnpm dev --env-file="./.env.local"
 op run --env-file="./.env.local" -- pnpm dev # or if you're using the 1password CLI
 ```
 
 Watch a folder for changes to prompt files and run `pnpm dev` for each change:
 
 ```bash
-pnpm watch --directory ./prompts
+pnpm watch --directory ./prompts --env-file="./.env.local"
 op run --env-file="./.env.local" -- pnpm watch --directory ./prompts # or if you're using the 1password CLI
 ```
 
